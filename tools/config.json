@@ -1,0 +1,33 @@
+{
+ "n": 3820,
+ "name": "Curb & Ramp Audit",
+ "function": "accessibility evaluator for accessible urban mobility with a local checklist and exportable report",
+ "palette": "#2dd4bf",
+ "layout": "dial",
+ "port": 38200,
+ "defaults": [
+  28.0,
+  18.0,
+  3.0,
+  19.0
+ ],
+ "result": [
+  64.29,
+  10.0,
+  190.0,
+  30.0
+ ],
+ "inputs": [
+  "Checklist items checked",
+  "Items passing",
+  "Critical barriers found",
+  "Minutes to fix one item"
+ ],
+ "outputs": [
+  "Pass rate (%)",
+  "Items to fix",
+  "Estimated fix time (min)",
+  "Critical share of failures (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 28 h24 a10 10 0 1 1 12 0 h24 v24 a10 10 0 1 0 0 12 v28 H34Z\" fill=\"none\" stroke=\"#2dd4bf\" stroke-width=\"7\"/></svg>"
+}
